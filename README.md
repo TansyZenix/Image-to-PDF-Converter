@@ -72,3 +72,7 @@ convert_folder_images_to_pdf("./images", "output.pdf")
 - `image.jpg` in this directory is a sample placeholder — replace it with your own images before use.
 - PDF only supports RGB mode; RGBA images are automatically converted.
 - The A4-fitted scripts use 2480×3508 px (300 DPI) as the canvas size.
+
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE) for details.
